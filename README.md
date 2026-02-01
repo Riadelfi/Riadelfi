@@ -1,16 +1,17 @@
-## Hi there 👋
+## About
+I am an 18-year-old Azerbaijani student with a strong interest in frontend development and software engineering.  
+I focus on building solid foundations, writing clean code, and continuously improving my technical skills.
+I'm open to learning, experimenting, and developing reliable, well-structured software solutions.
 
-<!--
-**Riadelfi/Riadelfi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I work with
+- HTML, CSS, JavaScript  
+- Frontend development and UI implementation  
+- Python (learning, scripting, and problem-solving)  
+- C (programming fundamentals and low-level concepts)  
+- Git and GitHub  
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Frontend engineering  
+- Software fundamentals and system-level understanding  
+- Learning new programming languages and tools  
+- Building practical, real-world projects  
