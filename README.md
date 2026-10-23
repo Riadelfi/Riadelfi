@@ -1,5 +1,5 @@
 ## About
-I am an 18-year-old Azerbaijani student with a strong interest in frontend development and software engineering.  
+I am an 19-year-old Azerbaijani student with a strong interest in frontend development and software engineering.  
 I focus on building solid foundations, writing clean code, and continuously improving my technical skills.
 I'm open to learning, experimenting, and developing reliable, well-structured software solutions.
 
